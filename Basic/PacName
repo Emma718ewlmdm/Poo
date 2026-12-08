@@ -1,7 +1,7 @@
 #PacName.py
 from Basic.Punto import Punto
 from Basic.Cuadro import Cuadro
-from RGB import RGB
+
 
 
 class PacName(Punto):
@@ -12,7 +12,7 @@ class PacName(Punto):
         self._colors = colors if colors is not None else {
             0: "black",
             1: "yellow",
-            # 2: RGB(255, 235, 0),
+        
         }
 
     def getsize(self):
