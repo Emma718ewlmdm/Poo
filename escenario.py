@@ -30,7 +30,7 @@ Hexagono(1180,490,45,"yellow").dibuja(lienzo)
 
 
 #titulo
-PacMan(475,45,400,"yellow").dibuja(lienzo)
+PacName(475,45,400,"yellow").dibuja(lienzo)
 
 #Lado izquierdo
 Estrella(350, 50, 100, "yellow", 5).dibuja(lienzo)
@@ -46,6 +46,7 @@ Hexagono(5,5,45,"yellow").dibuja(lienzo)
 Hexagono(5,85,45,"yellow").dibuja(lienzo)
 Hexagono(5,410,45,"yellow").dibuja(lienzo)
 Hexagono(5,490,45,"yellow").dibuja(lienzo)
-    # Ítems bonus (frutas)
-    cereza(1180, 600, 60, "red").dibuja(lienzo)
-    naranja(1250, 600, 50, "orange").dibuja(lienzo)
+
+ # Ítems bonus (frutas)
+cereza(1180, 600, 60, "red").dibuja(lienzo)
+naranja(1250, 600, 50, "orange").dibuja(lienzo)
